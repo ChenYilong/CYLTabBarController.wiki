@@ -1,0 +1,1 @@
+ [[CN]如何一行代码实现Lottie动画TabBar [EN]How to add animation of Lottie with one line of code]( https://github.com/ChenYilong/CYLTabBarController/issues/341 ) 
